@@ -18,8 +18,21 @@
     color: white;
   }
 
-  fieldset {
-    background-color: white;
+  .MuiOutlinedInput-root {
+    background-color: #ffffff;
+    color: #050f0b;
+  }
+
+  .MuiInputBase-input {
+    color: #050f0b;
+  }
+
+  .MuiInputLabel-root {
+    color: #050f0b;
+  }
+
+  .MuiInputLabel-root.Mui-focused {
+    color: #5000ca;
   }
 }
 

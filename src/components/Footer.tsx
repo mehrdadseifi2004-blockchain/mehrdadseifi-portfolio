@@ -2,15 +2,25 @@ import React from "react";
 import GitHubIcon from '@mui/icons-material/GitHub';
 import LinkedInIcon from '@mui/icons-material/LinkedIn';
 import '../assets/styles/Footer.scss'
+import { Language } from "../types/language";
 
-function Footer() {
+const copy = {
+  en: 'A portfolio designed & built by Mehrdad Seif with 💜',
+  fa: 'این پورتفولیو با عشق توسط مهرداد سیف طراحی و توسعه داده شده است 💜',
+};
+
+interface FooterProps {
+  language: Language;
+}
+
+function Footer({ language }: FooterProps) {
   return (
     <footer>
       <div>
-        <a href="https://github.com/yujisatojr" target="_blank" rel="noreferrer"><GitHubIcon/></a>
-        <a href="https://www.linkedin.com/in/yujisato/" target="_blank" rel="noreferrer"><LinkedInIcon/></a>
+        <a href="https://github.com/mehrdadseifi2004-blockchain" target="_blank" rel="noreferrer"><GitHubIcon/></a>
+        <a href="https://www.linkedin.com/in/mehrdad-seifi-23a7b3290/" target="_blank" rel="noreferrer"><LinkedInIcon/></a>
       </div>
-      <p>A portfolio designed & built by <a href="https://github.com/yujisatojr/react-portfolio-template" target="_blank" rel="noreferrer">Yuji Sato</a> with 💜</p>
+      <p>{copy[language]}</p>
     </footer>
   );
 }

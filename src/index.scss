@@ -1,3 +1,17 @@
+@font-face {
+  font-family: 'MjBeirutHeading';
+  src: url('../public/fonts/Mj_Beirut Heading.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'BHomaCustom';
+  src: url('../public/fonts/BHoma.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
 body {
   margin: 0;
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Oxygen",
@@ -31,6 +45,34 @@ a:hover {
 p, a, h1, h2, h3, h4, h5, label, button {
   color: white;
   font-family: "Lato", sans-serif;
+}
+
+/* When site is in Persian mode, switch global font to BHoma */
+.main-container.fa-lang {
+  p, a, h2, h3, h4, h5, label, button {
+    font-family: 'BHomaCustom', "Lato", sans-serif;
+  }
+}
+
+/* Use heading font only for the main name (Mehrdad Seif / مهرداد سیف) */
+.main-container.fa-lang .about-section h1 {
+  font-family: 'BHomaCustom', "Lato", sans-serif;
+}
+
+// Global fix for Material-UI input text visibility
+.contact-form {
+  .MuiInputBase-input,
+  .MuiInputBase-input input,
+  .MuiInputBase-input textarea {
+    color: #0d1116 !important;
+    -webkit-text-fill-color: #0d1116 !important;
+  }
+  
+  input,
+  textarea {
+    color: #0d1116 !important;
+    -webkit-text-fill-color: #0d1116 !important;
+  }
 }
 
 .navigation-bar {
